@@ -1,6 +1,6 @@
 = Welcome to jcommunity project =
 
-jCommunity is set of modules to add "community" features for a public web site.
+jCommunity is set of modules to add "community" features to a web site made with the [[http://jelix.org|Jelix framework]].
 
 The 0.2 version provides :
 
