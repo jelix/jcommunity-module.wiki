@@ -1,0 +1,31 @@
+= Extending jCommunity =
+
+The module is usable without modifying it. However, perhaps you would like to extends forms, to do things during the registration etc.
+
+You should not directly modify files of the module ! Use the features of Jelix which allow to "overload" files. Read the Jelix manual: http://jelix.org/articles/en/manual-1.1/overloads
+
+Here are the details. It works at least with jCommunity 0.2 (not 0.1).
+
+== Modifying the registration process ==
+
+Perhaps you would like to add additionnal fields in the registration form.
+
+First copy the registration.form.xml file into your var/overloads/jcommunity/forms/ and modify it by adding your specific fields.
+
+If you need to initialize values in this new fields, before the display of the form, create an event handler for the event //jcommunity_registration_init_form//. With this event, you could access to the form and the template through the event parameters "form" and "tpl". Example of an event listener:
+
+{{{
+TODO
+
+}}}
+
+
+== Listening events ==
+
+Many events are sent by jcommunity during many actions. Here is the list and parameters
+
+
+{{{
+TODO
+
+}}}
