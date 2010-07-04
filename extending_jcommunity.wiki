@@ -93,7 +93,7 @@ class mymodulecommunityListener extends jEventListener{
 class mymoduleaccountcommunityListener extends jEventListener{
 
    /**
-    * initialisation of the template before the  display of account details.
+    * initialisation of the template before the display of details account
     * event parameter:
     * - login  string  the login of the user
     * - user  object  the user record
@@ -153,7 +153,8 @@ class mymoduleaccountcommunityListener extends jEventListener{
    }
 
    /**
-    * user data have just been updated.
+    * user data are ok, and will be saved. you can do additional data process
+    * on the dao object before the save
     * event parameter:
     *  - record:  user dao record
     *  - login: user login
@@ -163,5 +164,84 @@ class mymoduleaccountcommunityListener extends jEventListener{
     */
    function onjcommunity_save_account ($event) {
    }
+
+    /**
+     * event sent before the deletion of an account.
+     *event parameter:
+     *  - login: the login of the account to delete
+     *event response:
+     *  - canremove : true if the account can be deleted
+     */
+    function onAuthCanRemoveUser ($event) {
+        
+    }
+
+    /**
+     * an account has been deleted.
+     * event parameter:
+     *  - login: the login of the user
+     *  - user: the dao record (invalid)
+     */
+    function onAuthRemoveUser ($event) {
+    }
 }
+}}}
+
+===  Events to track login and logout ===
+
+{{{
+class mymodulelogincommunityListener extends jEventListener{
+
+   /**
+    * initialisation of the form before its display or before
+    * the save.
+    * event parameter:
+    * - login 
+    */
+    function onAuthBeforeLogin ($event) {
+
+    }
+
+   /**
+    * 
+    * event parameter:
+    * - login
+    * - user
+    * event response
+    * - canlogin  true if ok
+    */
+    function onAuthCanLogin ($event) {
+
+    }
+
+    /**
+     *
+     * event parameter:
+     * - login
+     * - persistence
+     */
+    function onAuthLogin ($event) {
+        
+    }
+
+    /**
+     *
+     * event parameter:
+     * - login 
+     */
+    function onAuthErrorLogin ($event) {
+        
+    }
+
+    /**
+     *
+     * event parameter:
+     * - login 
+     */
+    function onAuthLogout ($event) {
+        
+    }
+
+}
+
 }}}
