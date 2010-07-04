@@ -25,6 +25,10 @@ In the future, some other features will be provide :
 * [[release_0.2|0.2 version]]
 * old : [[release_0.1|0.1 version]]
 
+== Documentation ==
+
+* [[extending_jcommunity|Extending jcommunity]]
+
 
 == Development version ==
 
