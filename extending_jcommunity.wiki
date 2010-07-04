@@ -22,10 +22,67 @@ TODO
 
 == Listening events ==
 
-Many events are sent by jcommunity during many actions. Here is the list and parameters
+Many events are sent by jcommunity during many actions. Here are some skeleton of event listeners you can implements.
 
 
+=== Events during registration ===
 {{{
-TODO
+class mymodulecommunityListener extends jEventListener{
+
+   /**
+    * initialisation of the form before its display or before
+    * the save.
+    * event parameter:
+    * - form  jFormsBase
+    * - tpl  jTpl the template; given only before the display
+    */
+    function onjcommunity_registration_init_form ($event) {
+
+    }
+
+   /**
+    * opportunity to prepare the user record before its save
+    * event parameter:
+    * - form  jFormsBase
+    * - user  user record
+    * event response:
+    * - errorRegistration: error message if there is an error
+    */
+    function onjcommunity_registration_prepare_save ($event) {
+
+    }
+
+    /**
+     * the user has just been saved
+     * event parameter:
+     * - user  user record
+     */
+    function onAuthNewUser ($event) {
+
+    }
+
+   /**
+    *the user is saved now. It is almost the save
+    *event as AuthNewUser, but you have the form object as
+    *an additionnal parameter.
+    * event parameter:
+    * - form  jFormsBase
+    * - user  user record
+    */
+   function onjcommunity_registration_after_save ($event) {
+
+   }
+
+   /**
+    * registration has been confirmed automatically or by the user
+    * you can update the user object (or other things), it will be then
+    * saved by jCommunity
+   * event parameter:
+   *  - user  user record
+   */
+   function onjcommunity_registration_confirm ($event) {
+
+   }
+}
 
 }}}
