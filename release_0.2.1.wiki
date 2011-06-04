@@ -1,7 +1,7 @@
 
 = jCommunity 0.2.1 =
 
-You need Jelix 1.2.
+You need Jelix 1.2. For Jelix 1.3, [[release_0.2.2|download the 0.2.2 version]].
 
 (It may not work with Jelix 1.0, as it uses some features specific to Jelix 1.1 and higher)
 
@@ -13,8 +13,7 @@ You need Jelix 1.2.
 
 == Download ==
 
-  * [[http://download.jelix.org/forge/jcommunity/jcommunity_0.2.1.tar.gz|jcommunity_0.2.1.tar.gz]]
-  * [[http://download.jelix.org/forge/jcommunity/jcommunity_0.2.1.zip|jcommunity_0.2.1.zip]]
+  * [[https://bitbucket.org/laurentj/jcommunity/downloads/jcommunity_0.2.1.zip|jcommunity_0.2.1.zip]]
 
 == Installation ==
 

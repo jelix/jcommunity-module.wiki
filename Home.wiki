@@ -2,9 +2,9 @@
 
 jCommunity is set of modules to add "community" features to a web site made with the [[http://jelix.org|Jelix framework]].
 
-The 0.2.1 version provides :
+The 0.2.2 version provides :
 
-* user registration: account creation, with confirmation by email and activation key. The form contains a captcha. 
+* user registration: account creation, with confirmation by email and activation key. The form contains a captcha.
 * users can choose their password
 * possibility to ask a new password when the user has loose his password (again, confirmation by email and activation key)
 * After a successful login, jcommunity can redirect to the page before the login
@@ -22,8 +22,8 @@ In the future, some other features will be provide :
 
 == Releases ==
 
-* [[release_0.2.1|0.2.1 version]]
-* old : [[release_0.2|0.2 version]], [[release_0.1|0.1 version]]
+* [[release_0.2.2|0.2.2 version]]
+* old : [[release_0.2.1|0.2.1 version]], [[release_0.2|0.2 version]], [[release_0.1|0.1 version]]
 
 == Documentation ==
 
@@ -33,4 +33,3 @@ In the future, some other features will be provide :
 == Development version ==
 
 To use the development version of jcommunity, or to contribute, [[contribute|read this page]]
-
