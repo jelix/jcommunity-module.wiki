@@ -19,7 +19,7 @@ The 0.2.2 version provides:
 
 Releases 
 
-* [0.2.2 version](release_0.2.2)
+* [0.2.2 version](./release_0.2.2)
 * old : [0.2.1 version](release_0.2.1), [0.2 version](release_0.2), [0.1 version](release_0.1)
 
 Documentation
