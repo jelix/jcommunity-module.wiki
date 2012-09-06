@@ -7,17 +7,17 @@ It works with Jelix 1.0 and 1.1.
 Features
 --------
 
-  * user registration: account creation, with confirmation by email and activation key
-  * users can choose their password
-  * possibility to ask a new password when the user has loose his password (again, confirmation by email and activation key)
-  * Profile editing
-  * login/logout form
+* user registration: account creation, with confirmation by email and activation key
+* users can choose their password
+* possibility to ask a new password when the user has loose his password (again, confirmation by email and activation key)
+* Profile editing
+* login/logout form
 
 Download
 --------
 
-  * [jcommunity_0.1.tar.gz](http://download.jelix.org/forge/jcommunity/jcommunity_0.1.tar.gz)
-  * [jcommunity_0.1.zip](http://download.jelix.org/forge/jcommunity/jcommunity_0.1.zip)
+* [jcommunity_0.1.tar.gz](http://download.jelix.org/forge/jcommunity/jcommunity_0.1.tar.gz)
+* [jcommunity_0.1.zip](http://download.jelix.org/forge/jcommunity/jcommunity_0.1.zip)
 
 Installation
 ------------

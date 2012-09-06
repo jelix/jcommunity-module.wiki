@@ -15,9 +15,9 @@ Latest jCommunity version works only with Jelix 1.2 and higher.
 
 Directories are:
 
-    * modules/: the jcommunity modules
-    * test/: a test application for development
-    * lib/: a version of jelix to use with the test application.
+  * modules/: the jcommunity modules
+  * test/: a test application for development
+  * lib/: a version of jelix to use with the test application.
 
 If you want to install jcommunity modules into your own application, copy the
 modules/jcommunity directory in a module repository of your application (in

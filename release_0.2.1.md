@@ -9,21 +9,21 @@ It may not work with Jelix 1.0, as it uses some features specific to Jelix 1.1 a
 New features and improvements
 -----------------------------
 
-  * Fixed a bug about an infinite loop when login is required
-  * An installer has been added
+* Fixed a bug about an infinite loop when login is required
+* An installer has been added
 
 Download
 --------
 
-  * [jcommunity_0.2.1.zip](https://bitbucket.org/laurentj/jcommunity/downloads/jcommunity_0.2.1.zip)
+* [jcommunity_0.2.1.zip](https://bitbucket.org/laurentj/jcommunity/downloads/jcommunity_0.2.1.zip)
 
 Installation
 ------------
 
-  * Extract the content of the downloaded archive.
-  * Copy the jcommunity directory in a module repository of your application (in yourapp/modules for example).
-  * install the jcommunity module  with the command installmodule: php jelix.php --myapp installmodule jcommunity
-  * You can change the start action in index/config.ini.php like this:
+* Extract the content of the downloaded archive.
+* Copy the jcommunity directory in a module repository of your application (in yourapp/modules for example).
+* install the jcommunity module  with the command installmodule: php jelix.php --myapp installmodule jcommunity
+* You can change the start action in index/config.ini.php like this:
 
         startModule=jcommunity
         startAction="login:index"

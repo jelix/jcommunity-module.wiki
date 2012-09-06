@@ -8,24 +8,24 @@ specific to Jelix 1.1)
 New features and improvements
 -----------------------------
 
-    * the default jCommunity table has new columns
-       * 'id', a numerical id which is now the new primary key
-       * create_date, a datetime field to store the date of the creation account
-    * better markup in templates, new title on pages
-    * many new events in controllers, to allow you to do processing at each step of the registration etc. 
-    * Added a captcha field into the registration form
-    * new messages to inform of the login fail, confirmations etc.
-    * After a successful login, jcommunity can redirect to the page before the login
-    * Fixed few bugs and memory issues...
-    * a form is provided for jauthdb_admin
-    * a module jcommunity_phorum is provided, to allow to synchronize authentification status between a jelix application and a phorum application
-    * a new module jmessenger : exprimental !!
+* the default jCommunity table has new columns
+  * 'id', a numerical id which is now the new primary key
+  * create_date, a datetime field to store the date of the creation account
+* better markup in templates, new title on pages
+* many new events in controllers, to allow you to do processing at each step of the registration etc. 
+* Added a captcha field into the registration form
+* new messages to inform of the login fail, confirmations etc.
+* After a successful login, jcommunity can redirect to the page before the login
+* Fixed few bugs and memory issues...
+* a form is provided for jauthdb_admin
+* a module jcommunity_phorum is provided, to allow to synchronize authentification status between a jelix application and a phorum application
+* a new module jmessenger : exprimental !!
 
 Download
 --------
 
-  * [jcommunity_0.2.tar.gz](http://download.jelix.org/forge/jcommunity/jcommunity_0.2.tar.gz)
-  * [jcommunity_0.2.zip](http://download.jelix.org/forge/jcommunity/jcommunity_0.2.zip)
+* [jcommunity_0.2.tar.gz](http://download.jelix.org/forge/jcommunity/jcommunity_0.2.tar.gz)
+* [jcommunity_0.2.zip](http://download.jelix.org/forge/jcommunity/jcommunity_0.2.zip)
 
 Installation
 ------------
