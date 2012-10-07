@@ -11,7 +11,7 @@ New features and improvements
 Download
 --------
 
-* [jcommunity_0.2.2.zip](https://bitbucket.org/laurentj/jcommunity/downloads/jcommunity_0.2.2.zip)
+* [jcommunity_0.2.2.zip](http://download.jelix.org/forge/jcommunity/jcommunity_0.2.2.zip)
 
 Installation
 ------------
