@@ -24,8 +24,8 @@ New features and improvements
 Download
 --------
 
-* [jcommunity_0.2.tar.gz](https://download.jelix.org/forge/jcommunity/jcommunity_0.2.tar.gz)
-* [jcommunity_0.2.zip](https://download.jelix.org/forge/jcommunity/jcommunity_0.2.zip)
+* [jcommunity_0.2.tar.gz](http://download.jelix.org/forge/jcommunity/jcommunity_0.2.tar.gz)
+* [jcommunity_0.2.zip](http://download.jelix.org/forge/jcommunity/jcommunity_0.2.zip)
 
 Installation
 ------------

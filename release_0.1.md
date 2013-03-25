@@ -16,8 +16,8 @@ Features
 Download
 --------
 
-* [jcommunity_0.1.tar.gz](https://download.jelix.org/forge/jcommunity/jcommunity_0.1.tar.gz)
-* [jcommunity_0.1.zip](https://download.jelix.org/forge/jcommunity/jcommunity_0.1.zip)
+* [jcommunity_0.1.tar.gz](http://download.jelix.org/forge/jcommunity/jcommunity_0.1.tar.gz)
+* [jcommunity_0.1.zip](http://download.jelix.org/forge/jcommunity/jcommunity_0.1.zip)
 
 Installation
 ------------

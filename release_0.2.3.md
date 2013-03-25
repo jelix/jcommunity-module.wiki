@@ -12,7 +12,7 @@ New features and improvements
 Download
 --------
 
-* [jcommunity_0.2.3.zip](https://github.com/downloads/laurentj/jcommunity/jcommunity_0.2.3.zip)
+* [jcommunity_0.2.3.zip](http://download.jelix.org/forge/jcommunity/jcommunity_0.2.3.zip)
 
 Installation
 ------------

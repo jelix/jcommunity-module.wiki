@@ -11,7 +11,7 @@ New features and improvements
 Download
 --------
 
-* [jcommunity_0.3.zip](https://download.jelix.org/forge/jcommunity/jcommunity_0.2.2.zip)
+* [jcommunity_0.3.zip](http://download.jelix.org/forge/jcommunity/jcommunity-0.3.zip)
 
 Installation
 ------------
