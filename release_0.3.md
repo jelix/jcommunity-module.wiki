@@ -1,17 +1,17 @@
-jCommunity 0.3
+jCommunity 0.3.1
 ================
 
-You need Jelix 1.4.
+You need Jelix 1.4 or Jelix 1.5.
 
 New features and improvements
 -----------------------------
 
-* compatibility with Jelix 1.4
+* compatibility with Jelix 1.4 or Jelix 1.5
 
 Download
 --------
 
-* [jcommunity_0.3.zip](http://download.jelix.org/forge/jcommunity/jcommunity-0.3.zip)
+* [jcommunity_0.3.1.zip](http://download.jelix.org/forge/jcommunity/jcommunity-0.3.1.zip)
 
 Installation
 ------------

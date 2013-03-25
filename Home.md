@@ -14,7 +14,7 @@ There are 3 modules:
 jCommunity module
 -----------------
 
-The 0.3 version provides:
+The 0.3.1 version provides:
 
 * user registration: account creation, with confirmation by email and activation key. The form contains a captcha.
 * users can choose their password
@@ -28,7 +28,7 @@ The 0.3 version provides:
 
 Releases 
 
-* [0.3 version](./wiki/release_0.3)
+* [0.3.1 version](./wiki/release_0.3)
 * old :  [0.2.3 version](./wiki/release_0.2.3), [0.2.2 version](./wiki/release_0.2.2), [0.2.1 version](./wiki/release_0.2.1), [0.2 version](./wiki/release_0.2), [0.1 version](./wiki/release_0.1)
 
 Documentation
