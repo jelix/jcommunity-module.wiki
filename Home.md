@@ -28,13 +28,13 @@ The 0.3 version provides:
 
 Releases 
 
-* [0.3 version](./release_0.3)
-* old :  [0.2.3 version](./release_0.2.3), [0.2.2 version](./release_0.2.2), [0.2.1 version](release_0.2.1), [0.2 version](release_0.2), [0.1 version](release_0.1)
+* [0.3 version](./wiki/release_0.3)
+* old :  [0.2.3 version](./wiki/release_0.2.3), [0.2.2 version](./wiki/release_0.2.2), [0.2.1 version](./wiki/release_0.2.1), [0.2 version](./wiki/release_0.2), [0.1 version](./wiki/release_0.1)
 
 Documentation
 -------------
 
-* [Extending jcommunity](extending_jcommunity)
+* [Extending jcommunity](./wiki/extending_jcommunity)
 
 
 Development version
