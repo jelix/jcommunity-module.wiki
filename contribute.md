@@ -11,7 +11,7 @@ You can also propose some patch by pulling a request from your clone.
 installation
 ------------
 
-Latest jCommunity version works only with Jelix 1.2 and higher.
+Latest jCommunity version works only with Jelix 1.4 and higher.
 
 Directories are:
 
@@ -46,6 +46,6 @@ You should change at least this values in this file:
 
 Setup other values as indicated in the documentation of this plugin.
 
-In your application, you should **not** use anything from the jauth module, but
+In your application, you should **not** use anything from the jauth and jauthdb modules, but
 only from jcommunity, since it provides all needed things, with some different
 behaviors.

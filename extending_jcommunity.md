@@ -5,9 +5,9 @@ The module is usable without modifying it. However, perhaps you would like to
 extends forms, to do things during the registration etc.
 
 You should not directly modify files of the module ! Use the features of Jelix
-which allow to "overload" files. [Read the Jelix manual](http://docs.jelix.org//en/manual-1.1/overloads)
+which allow to "overload" files. [Read the Jelix manual](http://docs.jelix.org/en/manual-1.4/overloads)
 
-Here are the details. It works at least with jCommunity 0.2 (not 0.1).
+Here are the details that work at least with jCommunity 0.3.
 
 Modifying the registration process
 ----------------------------------
