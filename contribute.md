@@ -8,8 +8,8 @@ features (you can discuss about it on the jelix.org forums).
 You can also propose some patch by pulling a request from your clone.
 
 
-installation
-------------
+installation for developers
+---------------------------
 
 To test jCommunity, install Virtualbox, Vagrant, and go into test/. Then type ```vagrant up```.
 

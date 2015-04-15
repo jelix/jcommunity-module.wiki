@@ -8,13 +8,14 @@ There are 3 modules:
 
 * jcommunity, to provide features for a user (see below)
 * jmessenger: a messaging service inside your web site.
-* jcommunity_phorum: synchronization of the authentification between ajelix web site and phorum, a PHP forum.
+* jcommunity_phorum: synchronization of the authentification between ajelix web site and
+  Phorum, a PHP forum. (deprecated)
 
 
 jCommunity module
 -----------------
 
-The 0.3.1 version provides:
+The 1.0 version provides:
 
 * user registration: account creation, with confirmation by email and activation key. The form contains a captcha.
 * users can choose their password
@@ -28,13 +29,14 @@ The 0.3.1 version provides:
 
 Releases 
 
-* [0.3.1 version](./wiki/release_0.3)
-* old :  [0.2.3 version](./wiki/release_0.2.3), [0.2.2 version](./wiki/release_0.2.2), [0.2.1 version](./wiki/release_0.2.1), [0.2 version](./wiki/release_0.2), [0.1 version](./wiki/release_0.1)
+* [1.0 version](release_1.0)
+* old :  [0.3.1 version](release_0.3), [0.2.3 version](release_0.2.3), [0.2.2 version](release_0.2.2), [0.2.1 version](release_0.2.1), [0.2 version](release_0.2), [0.1 version](release_0.1)
 
 Documentation
 -------------
 
-* [Extending jcommunity](./wiki/extending_jcommunity)
+* [Installation](installation)
+* [Extending jcommunity](extending_jcommunity)
 
 
 Development version
