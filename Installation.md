@@ -19,8 +19,7 @@ jcommunity.access = 2
 auth = auth.coord.ini.php
 ```
 
-Copy the ```lib/jelix/plugins/coord/auth/auth.coord.ini.php.dist``` into the file
-```var/config/auth.coord.ini.php```.
+Copy the ```lib/jelix/plugins/coord/auth/auth.coord.ini.php.dist``` into the file ```var/config/auth.coord.ini.php```.
 
 You should change at least this values in this file:
 
@@ -35,8 +34,18 @@ You should change at least this values in this file:
  ; name of the dao to get user datas
  dao = "jcommunity~user"
 ```
-
 Setup other values as indicated in the documentation of this plugin.
+
+
+install the jcommunity module with the command installmodule in your application: ```php cmd.php installmodule jcommunity```.
+
+You can change the start action in index/config.ini.php like this:
+
+```
+      startModule=jcommunity
+      startAction="login:index"
+```
+
 
 In your application, you should **not** use anything from the jauth and jauthdb modules, but
 only from jcommunity, since it provides all needed things, with some different
