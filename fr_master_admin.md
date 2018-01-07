@@ -10,6 +10,8 @@ de passe.
 Pour cela il faut donc remplacer l'utilisation des modules jauth et jauthdb par
 le module jcommunity. Voici comment faire.
 
+Note : cela fonctionne uniquement avec Jelix 1.6.5 ou plus.
+
 ## fichier de configuration général
 
 - declarer le chemin du  module dans l'appli. Soit dans le paramètre `modulePath`

@@ -9,6 +9,8 @@ password recovery or registration. So you may want to use jCommunity.
 To do it, you must replace modules jauth and jauthdb by jcommunity. Here are
 instructions.
 
+Note: this feature works only with Jelix 1.6.5 or higher.
+
 ## Main configuration file
 
 - Declare the path to the module into the application. Either in the

@@ -1,9 +1,9 @@
 Installation
 ============
 
-Latest jCommunity version works only with Jelix 1.4 and higher. You need to upgrade
+Latest jCommunity version works only with Jelix 1.6 and higher. You need to upgrade
 Jelix to the latest minor release of the branch you use. Minimum supported
-versions are 1.4.8, 1.5.6 and 1.6.5.
+versions are 1.6.5.
 
 
 Get the module from a zip
