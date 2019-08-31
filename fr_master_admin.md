@@ -10,7 +10,7 @@ de passe.
 Pour cela il faut donc remplacer l'utilisation des modules jauth et jauthdb par
 le module jcommunity. Voici comment faire.
 
-Note : cela fonctionne uniquement avec Jelix 1.6.5 ou plus.
+Note : cela fonctionne uniquement avec Jelix 1.6.16 ou plus.
 
 ## fichier de configuration général
 
@@ -55,21 +55,21 @@ jcommunity.installparam = "masteradmin;migratejauthdbusers"
 Si vous aviez ajouté des champs dans la table jlx_user ou si vous utilisiez une
 autre table et que vous voulez continuer à l'utiliser :
 
-1. indiquer de ne pas installer la table community_users
-    ```
-    jcommunity.installparam = "masteradmin;notjcommunitytable"
-    ```
-2. ajouter dans votre table les champs nécessaires à jCommunity si ils n'existent pas
-   déjà. Voir le fichier SQL dans jcommunity/install/sql. à savoir au moins les
-   champs status, keyactivate, request_date, create_date (ou similaires). Si il
-   y a des enregistrements, mettez le champs status à 1, et create_date avec la
-   date du jour.
-3. modifiez le fichier dao correspondant à votre table, en y ajoutant les
-   nouveaux champs et en créant une méthode verifyNickname
-   (voir un exemple dans le fichier jcommunity/daos/user.dao.xml)
-4. modifier le fichier form correspondant avec les nouveaux champs. voir un
+
+1. modifiez le fichier dao correspondant à votre table, en y ajoutant les
+   nouveaux champs et en créant une méthode verifyNickname.
+   Les champs login, status, keyactivate, request_date, create_date sont
+   obligatoires. Voir le fichier jcommunity/daos/user.dao.xml en exemple.
+2. le fichier de configuration auth.coord.ini.php est à priori déjà renseigné,
+   donc il faut indiquer à jcommunity de ne pas changer la configuration:
+   ```
+   jcommunity.installparam = "masteradmin;manualconfig"
+   ```
+3. modifier le fichier form correspondant avec les nouveaux champs. voir un
    exemple dans le fichier jcommunity/forms/account_admin.form.xml
 
+Après l'installation, si il y a des enregistrements, mettez le champs status à 1,
+et create_date avec la date du jour.
 
 ## configurer le mailer
 

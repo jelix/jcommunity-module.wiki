@@ -3,7 +3,7 @@ Installation
 
 Latest jCommunity version works only with Jelix 1.6 and higher. You need to upgrade
 Jelix to the latest minor release of the branch you use. Minimum supported
-versions are 1.6.5.
+version is 1.6.21.
 
 
 Get the module from a zip
@@ -23,12 +23,12 @@ Get the module from Composer
 In your composer.json, in the require section, indicate:
 
 ```
-"jelix/jcommunity-module": "1.1"
+"jelix/jcommunity-module": "1.3"
 ```
 
 After a `composer update`:
 
-1. if you use Jelix 1.6 or lower, you can declare jcommunity in the modulePath
+1. if you use Jelix 1.6, you can declare jcommunity in the modulePath
    parameter of the configuration. Example:
     ```
     modulePath=(...);app:vendors/jelix/jcommunity-module/modules/
@@ -48,6 +48,29 @@ Using jCommunity with master_admin
 jCommunity 1.1+ can be used with the master_admin module. Continue the
 installation by reading [the specific manual for this purpose](master_admin).
 
+
+Migration from an existing user table
+-------------------------------------
+
+If you install jCommunity in an existing application, there is probably an
+existing table for users, with a corresponding DAO and jForm files. 
+
+You have to modify the dao file to add fields required by jCommunity.
+
+If the dao file was not created by you, "overload" it, by copying it into
+`var/overloads/<the module>/daos/`, and you will modify this copy.
+
+Modify the dao file by adding new fields and adding same methods as in the file 
+jcommunity/daos/user.dao.xml. Fields status, keyactivate, request_date, create_date 
+and login are required.
+
+Modify also the form file you use (or overload it) with the new fields. see
+an example in jcommunity/forms/account_admin.form.xml.
+
+You will have to add the `manualconfig` parameters for the installer (see below).
+
+The install script of the module will automatically add new fields into the table. 
+
 Setup
 -----
 
@@ -65,28 +88,28 @@ jcommunity.installparam =
 auth=auth.coord.ini.php
 ```
 
-Configure also parameters in the mailer section. jCommunity needs to send mail to users.
+Configure also parameters in the mailer section. jCommunity needs to send mail 
+to users.
 
 The installer supports some parameters. You should list them into the
 `jcommunity.installparam`, with a semi colon as separator.
 
-- `rewriteconfig`: indicate to change automatically the jauth configuration
+- `manualconfig`: indicate to not change configuration of auth.coord.ini.php when 
+   it already exists and you want to use your own table, dao, form etc. 
 - `defaultuser` : register an "admin" user (passowrd: "admin") into the community_users table
 - `masteradmin` (1.1+): indicate that jcommunity is used for master_admin module.
   see [the dedicated chapter](master_admin)
-- `notjcommunitytable` (1.1+): do not create the community_users table. It's up to you
-  to do changes into your own SQL table. Not compatible with migratejauthdbusers
-  and defaultuser
 - `migratejauthdbusers` (1.1+): indicate to do migration  jlx_users records to community_users
+- Note: `rewriteconfig` and `notjcommunitytable` parameters does not exist anymore since 1.2.
 
-ex:
+
+Example:
 
 ```
-jcommunity.installparam = "rewriteconfig;defaultuser"
+jcommunity.installparam = "manualconfig;defaultuser"
 ```
 
 Don't forget double quotes, else characters after ";" will be interpreted as a comment.
-
 
 With jCommunity 1.1+, you can use jPref to allow to change some settings. If you
 want to use it, you should also install the jpref module:
@@ -102,9 +125,11 @@ To finish the setup, launch the installer
 php cmd.php installapp
 ```
 
-It then creates a `community_users` table. If you have already a table of users, you can
-add new fields of `community_users` in your table. You should then override all DAOs of
-the jcommunity module to change fieldnames and the table.
+It then creates or update the table indicated into the dao used for the users.
+By default it will be a `community_users` table. If you have already a table 
+of users, you can add new fields of `community_users` in your table. 
+You should then override all DAOs of the jcommunity module to change fieldnames 
+and the table.
 
 The auth coordplugin is automatically activated in your configuration. However,
 verify in your ini file `yourapp/var/config/auth.coord.ini.php`, that you have these values: 
@@ -141,7 +166,7 @@ It shows links to the login form, the register form if the user isn't authentica
 the logout page and account page if he is authenticated.
 
 
-You can change the start action in index/config.ini.php like this:
+You can change the start action in index/config.ini.php like this (Jelix 1.6):
 
 ```
     startModule=jcommunity

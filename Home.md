@@ -13,11 +13,13 @@ There are 2 modules:
 jCommunity module
 -----------------
 
-The 1.1 version provides:
+The 1.3 version provides:
 
 - user registration: account creation, with confirmation by email and activation key. The form contains a captcha.
-- users can choose their password
-- possibility to ask a new password when the user has loose his password (again, confirmation by email and activation key)
+- the administrator can reset the password of a user
+- the administrator can resend an email validation to a user
+- users can choose and change their password
+- possibility to ask a new password when the user has forgotten his password (again, confirmation by email and activation key)
 - Profile editing
 - login/logout form
 - many new events in controllers, to allow you to do processing at each step
@@ -28,8 +30,8 @@ The 1.1 version provides:
 
 Releases 
 
-* [1.1 version](release_1.1)
-* old : [1.0 version](release_1.0),  [0.3.1 version](release_0.3), [0.2.3 version](release_0.2.3), [0.2.2 version](release_0.2.2), [0.2.1 version](release_0.2.1), [0.2 version](release_0.2), [0.1 version](release_0.1)
+* [1.3 version](release_1.3)
+* old : [1.2 version](release_1.2), [1.1 version](release_1.1), [1.0 version](release_1.0),  [0.3.1 version](release_0.3), [0.2.3 version](release_0.2.3), [0.2.2 version](release_0.2.2), [0.2.1 version](release_0.2.1), [0.2 version](release_0.2), [0.1 version](release_0.1)
 
 Documentation
 -------------
