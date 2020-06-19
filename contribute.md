@@ -11,6 +11,4 @@ You can also propose some patch by pulling a request from your clone.
 installation for developers
 ---------------------------
 
-To test jCommunity, install Virtualbox, Vagrant, and go into test/. Then type ```vagrant up```.
-
-You should then be able to see something in your browser at the address: localhost:8024 ;-)
+To test jCommunity, go into test/ and read the README.md
