@@ -12,3 +12,4 @@ installation for developers
 ---------------------------
 
 To test jCommunity, go into test/ and read the README.md
+

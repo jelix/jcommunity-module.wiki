@@ -9,7 +9,7 @@ version is 1.6.21.
 Get the module from a zip
 --------------------------
 
-Download the package from http://download.jelix.org/forge/jcommunity/
+Download the package from https://download.jelix.org/jelix/modules/jcommunity/
 and extract it somewhere.
 
 You can then move modules/jcommunity into a module repository of your application,
@@ -34,6 +34,18 @@ After a `composer update`:
     modulePath=(...);app:vendors/jelix/jcommunity-module/modules/
     ```
 2. if you use Jelix 1.7 or higher, it is automatically declared.
+
+Installing some locales
+--------------------
+
+jCommunity is provided with en_US, fr_FR and pt_PT locales.
+
+If you want other languages, download corresponding zip files from https://download.jelix.org/jelix/langpacks/jcommunity/
+and unzip them into the `app/locales/` directory of your application if you
+are a developper, or into the `var/locales` if you want to add locales to
+a Jelix application you just installed.
+
+
 
 About the jauth and jauthdb module
 -----------------------------------
