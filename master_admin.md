@@ -13,20 +13,17 @@ Note: this feature works only with Jelix 1.6.21 or higher
 
 ## Main configuration file
 
-- Declare the path to the module into the application. Either in the
-  `modulePath` parameter in the configuration (jelix 1.6), or in the
-  application.init.php file (jelix 1.7+)
-- Activate the jcommunity module and deactivate jauth and jauthdb
+If you are using Jelix 1.7+, skip this section. The configuration file is modified by the configurator of Jelix (see the installation chapter)
+
+Else, for Jelix 1.6, add these lines into the configuration file of your application, in the corresponding sections :
 
 ```
 [modules]
-jauth.access = 0
-jauthdb.access = 0
-jcommunity.access = 2
+...
 jcommunity.installparam = masteradmin
 
 [simple_urlengine_entrypoints]
-
+...
 admin="jacl2db~*@classic, jacl2db_admin~*@classic, jauthdb_admin~*@classic, master_admin~*@classic, jpref_admin~*@classic,jcommunity~*@classic"
 
 ```
