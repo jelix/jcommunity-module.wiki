@@ -35,8 +35,38 @@ After a `composer update`:
     ```
 2. if you use Jelix 1.7 or higher, it is automatically declared.
 
+activating the module
+---------------------
+
+Once the module files are into your application, you should launch the installer.
+
+1. if you use Jelix 1.6, launch this command:
+
+```
+php install/installer.php
+```
+
+2. if you use Jelix 1.7+, launch this command:
+
+```
+php dev.php module:configure jcommunity
+```
+It will ask you some configuration parameters.
+
+If you want jmessenger:
+```
+php dev.php module:configure jmessenger
+```
+
+Then, you finish with this command:
+
+```
+php install/installer.php
+```
+
+
 Installing some locales
---------------------
+-----------------------
 
 jCommunity is provided with en_US, fr_FR and pt_PT locales.
 
