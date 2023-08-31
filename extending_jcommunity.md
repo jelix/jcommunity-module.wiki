@@ -68,9 +68,9 @@ of event listeners you can implements.
             }
         
            /**
-            *the user is saved now. It is almost the save
-            *event as AuthNewUser, but you have the form object as
-            *an additionnal parameter.
+            * the user is saved now. It is almost the same
+            * event as AuthNewUser, but you have the form object as
+            * an additionnal parameter.
             * event parameter:
             * - form  jFormsBase
             * - user  user record
@@ -91,7 +91,7 @@ of event listeners you can implements.
            }
         }
 
-### Events during account editing
+### Events during account editing
 
 
         class mymoduleaccountcommunityListener extends jEventListener{

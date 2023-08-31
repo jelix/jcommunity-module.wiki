@@ -26,6 +26,8 @@ resetPasswordEnabled = on
 
 ## settings with jPref (jCommunity 1.1+)
 
+Note: using jPref is deprecated.
+
 Using jPref allows to the admin user to change some settings (registration
 and reset password) directly from the jpref_admin interface. If jPref is activated,
 settings `registrationEnabled` and `resetPasswordEnabled` in the
